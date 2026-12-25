@@ -1,19 +1,10 @@
 plugins {
-    id 'java'
+    id 'com.android.application' version '8.7.3' apply false
 }
 
-group = 'com.ragdollslife'
-version = '1.0'
-
-repositories {
-    mavenCentral()
-}
-
-dependencies {
-    implementation 'com.badlogicgames.gdx:gdx:1.13.5'
-}
-
-java {
-    sourceCompatibility = JavaVersion.VERSION_17
-    targetCompatibility = JavaVersion.VERSION_17
+allprojects {
+    repositories {
+        google()
+        mavenCentral()
+    }
 }
